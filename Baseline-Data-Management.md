@@ -46,3 +46,4 @@ For reference to the consolidated wattage list, please refer to the sheet [here]
 ![image-20240716-054108](https://github.com/user-attachments/assets/3e988e51-4544-44f4-a6e7-2befb2dced46)
 ![image-20240315-094445](https://github.com/user-attachments/assets/91630f91-ad40-477b-b937-3e5fc74b26ef)
 
+Check this requirement task #18
